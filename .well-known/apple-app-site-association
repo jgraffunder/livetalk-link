@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["76C874Z94U.cc.nexaai.livetalk"],
+        "components": [{ "/": "/t/*", "comment": "talk links carry the talk's code" }]
+      }
+    ]
+  }
+}
